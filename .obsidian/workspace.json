@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "a19b691f35d43e8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "6198591fcc4a8e46",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "782927a8a66d5437",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ecd42668c5ed906e",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f09f2c5a58e5292",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd530ecc44a8d72a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "60e11f6b43587084",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "71e2255290ad70bb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 505.890625
+  },
+  "right": {
+    "id": "5629934bf7d39ee5",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f5c985c9196114e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "51ce747ec4ac28a9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "b4f56edcc998d1cf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "683f61a12a0d3c10",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "492de37c30e83d53",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "dc72cee862d24479",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "masking-as-md:Open text file": false
+    }
+  },
+  "active": "782927a8a66d5437",
+  "lastOpenFiles": [
+    "docs/AI-compiler/pipeline/index.md",
+    "docs/AI-compiler/pipeline/codegen/index.md",
+    "docs/AI-compiler/pipeline/codegen/mkdocs.yml",
+    "docs/AI-compiler/impls/MLIR/index.md",
+    "docs/AI-compiler/pipeline/tag-AI-compiler-pipeline.md",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-vectorization=向量化.txt",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-memory-wall~bandwidth-bottleneck=memory-bound~CPU>>memory-bandwidth=带宽.txt",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-loop-tiling=循环分块.txt",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-kernel-launch.txt",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-deep-learning-bottleneck~bandwidth-bottleneck=memory-bound.txt",
+    "docs/AI-compiler/pipeline/operator-optimizer/tag-loop-tiling=循环分块.txt",
+    "docs/AI-compiler/pipeline/graph-optimizer/tag-computational-graph-simplification=计算图化简.txt",
+    "docs/AI-compiler/pipeline/tag-ASIC=application-specific-integrated-circuit.txt",
+    "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-Model之后-Auto-Tiling-与-Auto-Tensorize的技术演进/index.md",
+    "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-Model之后-Auto-Tiling-与-Auto-Tensorize的技术演进/mkdocs.yml",
+    "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-compilation/index.md",
+    "docs/AI-compiler/pipeline/operator-optimizer/Operator-Level-Optimization/index.md",
+    "docs/AI-compiler/pipeline/LLM-Specific-Optimization/index.md",
+    "docs/AI-compiler/pipeline/Memory-Optimization/index.md",
+    "docs/AI-compiler/pipeline/graph-optimizer/index.md",
+    "docs/AI-compiler/pipeline/graph-IR/index.md",
+    "docs/AI-compiler/Operator/index.md",
+    "docs/AI-compiler/pipeline/Optimization/Polyhedral-Model之后-Auto-Tiling-与-Auto-Tensorize的技术演进/index.md",
+    "docs/AI-compiler/pipeline/Optimization/Graph-Level-Optimization/index.md",
+    "docs/AI-compiler/pipeline/Optimization/index.md",
+    "docs/AI-compiler/pipeline/codegen/Instruction-Optimization/index.md",
+    "docs/AI-compiler/index.md",
+    "docs/AI-compiler/impls/index.md",
+    "docs/AI-compiler/books/index.md",
+    "docs/AI-compiler/books/tencent-AI编译器后端优化/index.md",
+    "docs/AI-compiler/pipeline/operator-optimizer/index.md",
+    "docs/AI-compiler/学习路径/万能锤/index.md",
+    "docs/AI-compiler/Summary.md",
+    "docs/AI-compiler/pipeline/tensor-IR/index.md",
+    "docs/AI-compiler/IR.md"
+  ]
+}
