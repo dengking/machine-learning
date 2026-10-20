@@ -120,6 +120,9 @@ AI 编译器是连接上层深度学习框架与底层硬件（GPU / [ASIC](docs
 - 关注大模型场景（面试 / 工程实践的热点） → 直接进入 [LLM-Specific-Optimization](docs/AI-compiler/pipeline/LLM-Specific-Optimization/index.md)
 - 关注传统"打地基"式的优化 → 从 [graph-optimizer](docs/AI-compiler/pipeline/graph-optimizer/index.md) 开始
 
+## Progressive Lowering
+https://feishu.doubao.com/docx/A1dJdKAjuoAJUYx9OMLcS5UGnph
+
 ## 参考
 
 - [【AI系统】AI 编译器后端优化](https://cloud.tencent.com/developer/article/2472318?policyId=1003)
