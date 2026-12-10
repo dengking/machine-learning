@@ -33,6 +33,6 @@ Some examples of algorithms where feature scaling matters are:
 
 following slide screenshot is taken from **Andrew Ng coursera machine learning course** where he shows how we converge to optimal value using gradient descent with out feature scaling (left) and with feature scaling(right).
 
-![](./0_nBRmuBACyxk-XBbE.webp)
+![](0_nBRmuBACyxk-XBbE.webp)
 
 ![](https://miro.medium.com/v2/resize:fit:1400/0*nBRmuBACyxk-XBbE.png)

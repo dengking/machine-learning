@@ -11,10 +11,14 @@
             "id": "94b04f8f0e482056",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "docs/theory/deep-learning/transformer&attention/tag-transformer&attention~KV-cache~paged-attention.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "tag-transformer&attention~KV-cache~paged-attention"
             }
           }
         ]
@@ -155,6 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "docs/theory/deep-learning/transformer&attention/tag-transformer&attention~KV-cache~paged-attention.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,6 +189,15 @@
   },
   "active": "94b04f8f0e482056",
   "lastOpenFiles": [
+    "docs/theory/deep-learning/transformer&attention/tag-transformer&attention~paged-attention.md",
+    "docs/theory/deep-learning/transformer&attention/tag-transformer&attention~KV-cache~paged-attention.md",
+    "docs/theory/deep-learning/transformer&attention/paged-attention/paged-attention.md",
+    "docs/theory/deep-learning/transformer&attention/paged-attention/tag-KV-cache.md",
+    "tag-KV-cache.md",
+    "docs/theory/deep-learning/transformer&attention/paged-attention/tag-paged-attention-vLLM.md",
+    "docs/theory/deep-learning/transformer&attention/transformer&attention.md",
+    "docs/theory/deep-learning/transformer&attention/paged-attention",
+    "docs/theory/deep-learning/transformer&attention/papers.md",
     "docs/AI-compiler/pipeline/Memory-Optimization/index.md",
     "docs/AI-compiler/pipeline/index.md",
     "docs/AI-compiler/impls/TVM/doc/tag-compiler-pipeline~AI~progressive-lowering=多层渐进优化=逐级下降~MLIR.txt",
@@ -198,7 +212,6 @@
     "docs/AI-compiler/pipeline/graph-IR/tag-graph-IR~Torch.txt",
     "docs/AI-compiler/pipeline/graph-IR/tag-graph-IR~OpenXLA-StableHLO_副本.txt",
     "docs/AI-compiler/pipeline/graph-IR/tag-graph-IR~OpenXLA-StableHLO.txt",
-    "docs/AI-compiler/pipeline/graph-IR/tag-graph-IR~StableHLO.txt",
     "docs/AI-compiler/impls/MLIR/index.md",
     "docs/AI-compiler/impls/MLIR/tag-compiler-pipeline~AI~progressive-lowering.md",
     "docs/AI-compiler/pipeline/tag-compiler-pipeline~AI~progressive-lowering.md",
@@ -211,13 +224,6 @@
     "docs/AI-compiler/pipeline/codegen/index.md",
     "docs/AI-compiler/pipeline/tag-AI-compiler-pipeline.md",
     "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-Model之后-Auto-Tiling-与-Auto-Tensorize的技术演进/index.md",
-    "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-compilation/index.md",
-    "docs/AI-compiler/pipeline/operator-optimizer/Operator-Level-Optimization/index.md",
-    "docs/AI-compiler/pipeline/LLM-Specific-Optimization/index.md",
-    "docs/AI-compiler/pipeline/graph-optimizer/index.md",
-    "docs/AI-compiler/Operator/index.md",
-    "docs/AI-compiler/pipeline/Optimization/Polyhedral-Model之后-Auto-Tiling-与-Auto-Tensorize的技术演进/index.md",
-    "docs/AI-compiler/pipeline/Optimization/Graph-Level-Optimization/index.md",
-    "docs/AI-compiler/pipeline/Optimization/index.md"
+    "docs/AI-compiler/pipeline/operator-optimizer/Polyhedral-compilation/index.md"
   ]
 }
